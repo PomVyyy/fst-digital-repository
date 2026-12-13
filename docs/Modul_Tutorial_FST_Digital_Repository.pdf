@@ -1,0 +1,545 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R] /Count 8 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1107 >>
+stream
+0.06 0.16 0.26 rg
+BT /F2 18 Tf 1 0 0 1 72 610 Tm (MODUL TUTORIAL PEMBUATAN APLIKASI WEB) Tj ET
+0.11 0.44 0.65 rg
+BT /F2 20 Tf 1 0 0 1 72 584 Tm (FST DIGITAL REPOSITORY) Tj ET
+0.25 0.32 0.42 rg
+BT /F1 12 Tf 1 0 0 1 72 558 Tm (Berbasis PHP 8, MySQL/SQLite, HTML5, CSS3 & JavaScript) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 72 530 Tm (--------------------------------------------------------------------) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 11 Tf 1 0 0 1 72 506 Tm (Proyek Akhir Mata Kuliah Pemrograman Berbasis Platform) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 11 Tf 1 0 0 1 72 488 Tm (Fakultas Sains dan Teknologi) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 72 460 Tm (Cakupan Modul: Perancangan Database Relasional, Konfigurasi PDO, Sistem) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 72 445 Tm (Autentikasi & RBAC, Language Switcher \(ID/EN\), Upload & Preview PDF,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 72 430 Tm (Pencarian & Pagination, Fitur Bonus, serta Panduan Menjalankan Aplikasi.) Tj ET
+0.40 0.45 0.55 rg
+BT /F1 8 Tf 1 0 0 1 54 32 Tm (Modul Tutorial FST Digital Repository | Halaman 1 / 8) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 9 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 1638 >>
+stream
+0.06 0.16 0.26 rg
+BT /F2 15 Tf 1 0 0 1 54 780 Tm (DAFTAR ISI) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 756 Tm (==========================================================================) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 10.5 Tf 1 0 0 1 54 738 Tm (BAB 1 : Pendahuluan dan Persiapan Lingkungan Pengembangan) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9.5 Tf 1 0 0 1 64 722 Tm (    - 1.1 Kebutuhan Perangkat Lunak & Struktur Folder Proyek) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 10.5 Tf 1 0 0 1 54 704 Tm (BAB 2 : Perancangan Database dan Skema Relasional) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9.5 Tf 1 0 0 1 64 688 Tm (    - 2.1 Cuplikan DDL Tabel Utama \(database/schema.sql\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 10.5 Tf 1 0 0 1 54 670 Tm (BAB 3 : Konfigurasi Koneksi PDO, Autentikasi, RBAC, dan Language Switcher) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9.5 Tf 1 0 0 1 64 654 Tm (    - 3.1 Contoh Implementasi Pengelolaan Hak Akses & Alih Bahasa) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 10.5 Tf 1 0 0 1 54 636 Tm (BAB 4 : Implementasi Upload PDF, CRUD Dokumen, Preview Inline, dan Download) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9.5 Tf 1 0 0 1 64 620 Tm (    - 4.1 Validasi Magic Header PDF & Streaming Inline \(view_pdf.php\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 10.5 Tf 1 0 0 1 54 602 Tm (BAB 5 : Pencarian, Pengelompokan, Pagination, dan Fitur Bonus) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 10.5 Tf 1 0 0 1 54 582 Tm (BAB 6 : Panduan Menjalankan dan Menguji Aplikasi) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9.5 Tf 1 0 0 1 64 566 Tm (    - 6.1 Langkah Menjalankan Aplikasi di XAMPP / PHP CLI) Tj ET
+0.40 0.45 0.55 rg
+BT /F1 8 Tf 1 0 0 1 54 32 Tm (Modul Tutorial FST Digital Repository | Halaman 2 / 8) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 11 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+11 0 obj
+<< /Length 5138 >>
+stream
+0.06 0.16 0.26 rg
+BT /F2 13.5 Tf 1 0 0 1 54 780 Tm (BAB 1: Pendahuluan dan Persiapan Lingkungan Pengembangan) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 54 760 Tm (----------------------------------------------------------------------------------) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 746 Tm (Modul ini membahas langkah demi langkah pembuatan Aplikasi Web Digital Repository untuk) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 731.5 Tm (Fakultas Sains dan Teknologi \(FST\) menggunakan bahasa pemrograman PHP 8 \(PDO\), database) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 717.0 Tm (MySQL/MariaDB \(dengan dukungan otomatis SQLite untuk mode portabel\), HTML5, CSS3, dan) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 702.5 Tm (JavaScript.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 682.0 Tm (Aplikasi dirancang untuk memenuhi kebutuhan pengelolaan dokumen akademik \(Jurnal,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 667.5 Tm (Skripsi, Penelitian, Artikel, dan Laporan\) yang dikelompokkan berdasarkan Program Studi) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 653.0 Tm (di lingkungan FST.) Tj ET
+0.11 0.44 0.65 rg
+BT /F2 10.5 Tf 1 0 0 1 54 628.5 Tm (1.1 Kebutuhan Perangkat Lunak & Struktur Folder Proyek) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 612.5 Tm (Perangkat Lunak:) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 601.0 Tm (1. XAMPP \(PHP 8.2+ & MySQL/MariaDB\) atau PHP CLI 8.2+) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 589.5 Tm (2. Browser Modern \(Google Chrome / Microsoft Edge / Firefox\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 578.0 Tm (3. Code Editor \(Visual Studio Code\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 566.5 Tm ( ) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 555.0 Tm (Struktur Folder Proyek \(fst-digital-repository/\):) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 543.5 Tm (|-- assets/) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 532.0 Tm (|   |-- css/style.css          \(Desain UI/UX responsif\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 520.5 Tm (|   \\-- js/app.js              \(Interaksi navbar & fullscreen PDF\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 509.0 Tm (|-- config/) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 497.5 Tm (|   |-- config.php             \(Konstanta aplikasi, upload & session\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 486.0 Tm (|   \\-- database.php           \(Koneksi PDO MySQL & fallback SQLite\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 474.5 Tm (|-- database/) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 463.0 Tm (|   |-- schema.sql             \(Skema & seed MySQL untuk phpMyAdmin\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 451.5 Tm (|   |-- schema_sqlite.sql      \(Skema SQLite otomatis\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 440.0 Tm (|   \\-- seed_documents.php     \(Generator PDF sampel & data awal\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 428.5 Tm (|-- docs/                      \(Modul tutorial DOCX & PDF\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 417.0 Tm (|-- includes/) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 405.5 Tm (|   |-- auth.php               \(Autentikasi, RBAC, CSRF, Flash\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 394.0 Tm (|   |-- functions.php          \(Upload PDF, riwayat, pagination\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 382.5 Tm (|   |-- header.php             \(Navbar, language switcher, alerts\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 371.0 Tm (|   |-- footer.php             \(Footer aplikasi\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 359.5 Tm (|   \\-- lang.php               \(Sistem alih bahasa ID/EN\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 348.0 Tm (|-- lang/) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 336.5 Tm (|   |-- id.php                 \(Kamus Bahasa Indonesia\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 325.0 Tm (|   \\-- en.php                 \(Kamus Bahasa Inggris\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 313.5 Tm (|-- uploads/documents/         \(Penyimpanan file PDF terunggah\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 302.0 Tm (|-- index.php                  \(Katalog, pencarian, filter & pagination\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 290.5 Tm (|-- document.php               \(Detail, preview PDF, rating & komentar\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 279.0 Tm (|-- upload.php / edit.php / delete.php) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 267.5 Tm (|-- view_pdf.php / download.php) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 256.0 Tm (|-- login.php / register.php / logout.php) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 244.5 Tm (|-- bookmarks.php / bookmark_toggle.php) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 233.0 Tm (|-- history.php / dashboard.php / admin.php) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 221.5 Tm (\\-- README.md) Tj ET
+0.40 0.45 0.55 rg
+BT /F1 8 Tf 1 0 0 1 54 32 Tm (Modul Tutorial FST Digital Repository | Halaman 3 / 8) Tj ET
+
+endstream
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 13 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 4864 >>
+stream
+0.06 0.16 0.26 rg
+BT /F2 13.5 Tf 1 0 0 1 54 780 Tm (BAB 2: Perancangan Database dan Skema Relasional) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 54 760 Tm (----------------------------------------------------------------------------------) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 746 Tm (Basis data fst_repository terdiri dari 6 tabel utama yang saling berelasi menggunakan) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 731.5 Tm (Foreign Key untuk menjaga integritas referensial data pengguna, program studi, dokumen) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 717.0 Tm (PDF, bookmark favorit, ulasan rating/komentar, dan riwayat akses.) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 9 Tf 1 0 0 1 58 692.5 Tm ([Nama Tabel]  Kolom Utama  ->  Keterangan & Relasi) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 679.5 Tm ([users]  id, full_name, email, nim_nidn, password_hash, role, is_active  ->  Menyimpan) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 666.5 Tm (akun Admin \('admin'\) dan Pengguna \('user'\).) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 653.5 Tm ([study_programs]  id, code, name_id, name_en  ->  Daftar 8 program studi FST \(TI, SI,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 640.5 Tm (MAT, BIO, FIS, KIM, STAT, SD\).) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 627.5 Tm ([documents]  id, user_id, study_program_id, title, author, publication_year, category,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 614.5 Tm (keywords, abstract, file_name, original_file_name, file_size, view_count,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 601.5 Tm (download_count  ->  Metadata dokumen PDF. Berelasi ke users dan study_programs.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 588.5 Tm ([bookmarks]  id, user_id, document_id, created_at  ->  Menyimpan dokumen favorit per) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 575.5 Tm (pengguna \(UNIQUE user_id, document_id\).) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 562.5 Tm ([ratings_comments]  id, user_id, document_id, rating, comment, updated_at  ->) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 549.5 Tm (Menyimpan rating bintang \(1-5\) dan komentar ulasan pengguna.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 536.5 Tm ([reading_history]  id, user_id, document_id, action_type, access_count,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 58 523.5 Tm (last_accessed_at  ->  Mencatat riwayat view, preview, dan download pengguna.) Tj ET
+0.11 0.44 0.65 rg
+BT /F2 10.5 Tf 1 0 0 1 54 498.5 Tm (2.1 Cuplikan DDL Tabel Utama \(database/schema.sql\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 482.5 Tm (CREATE TABLE IF NOT EXISTS `documents` \() Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 471.0 Tm (  `id` INT UNSIGNED NOT NULL AUTO_INCREMENT,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 459.5 Tm (  `user_id` INT UNSIGNED NOT NULL,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 448.0 Tm (  `study_program_id` INT UNSIGNED NOT NULL,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 436.5 Tm (  `title` VARCHAR\(255\) NOT NULL,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 425.0 Tm (  `author` VARCHAR\(200\) NOT NULL,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 413.5 Tm (  `publication_year` SMALLINT UNSIGNED NOT NULL,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 402.0 Tm (  `category` ENUM\('Jurnal','Skripsi','Penelitian','Artikel','Laporan'\) NOT NULL,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 390.5 Tm (  `keywords` VARCHAR\(255\) NOT NULL,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 379.0 Tm (  `abstract` TEXT NOT NULL,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 367.5 Tm (  `file_name` VARCHAR\(255\) NOT NULL,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 356.0 Tm (  `original_file_name` VARCHAR\(255\) NOT NULL,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 344.5 Tm (  `file_size` INT UNSIGNED NOT NULL DEFAULT 0,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 333.0 Tm (  `view_count` INT UNSIGNED NOT NULL DEFAULT 0,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 321.5 Tm (  `download_count` INT UNSIGNED NOT NULL DEFAULT 0,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 310.0 Tm (  PRIMARY KEY \(`id`\),) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 298.5 Tm (  CONSTRAINT `fk_documents_user` FOREIGN KEY \(`user_id`\) REFERENCES `users`\(`id`\) ON) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 287.0 Tm (DELETE CASCADE,) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 275.5 Tm (  CONSTRAINT `fk_documents_prodi` FOREIGN KEY \(`study_program_id`\) REFERENCES) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 264.0 Tm (`study_programs`\(`id`\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 252.5 Tm (\) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;) Tj ET
+0.40 0.45 0.55 rg
+BT /F1 8 Tf 1 0 0 1 54 32 Tm (Modul Tutorial FST Digital Repository | Halaman 4 / 8) Tj ET
+
+endstream
+endobj
+14 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 15 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+15 0 obj
+<< /Length 3584 >>
+stream
+0.06 0.16 0.26 rg
+BT /F2 13.5 Tf 1 0 0 1 54 780 Tm (BAB 3: Konfigurasi Koneksi PDO, Autentikasi, RBAC, dan Language Switcher) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 54 760 Tm (----------------------------------------------------------------------------------) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 746 Tm (Pada file config/database.php, fungsi getDB\(\) menggunakan PDO dengan prepared statements) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 731.5 Tm (untuk mencegah SQL Injection. Pengaturan DB_DRIVER = 'auto' mencoba koneksi ke MySQL) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 717.0 Tm (XAMPP terlebih dahulu, dan secara otomatis beralih ke SQLite apabila layanan MySQL) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 702.5 Tm (sedang tidak aktif.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 682.0 Tm (Sistem keamanan pada includes/auth.php mencakup hashing kata sandi menggunakan) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 667.5 Tm (password_hash\(..., PASSWORD_BCRYPT\), verifikasi CSRF token pada setiap form POST) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 653.0 Tm (\(csrfField\(\) dan requireValidCsrf\(\)\), serta pembatasan hak akses berbasis peran melalui) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 638.5 Tm (requireLogin\(\), requireAdmin\(\), dan canManageDocument\(\).) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 618.0 Tm (Fitur Language Switcher \(Indonesia/Inggris\) diimplementasikan pada includes/lang.php) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 603.5 Tm (dengan kamus kata pada lang/id.php dan lang/en.php. Pilihan bahasa disimpan di) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 589.0 Tm ($_SESSION['lang'] dan cookie browser sehingga konsisten di seluruh halaman.) Tj ET
+0.11 0.44 0.65 rg
+BT /F2 10.5 Tf 1 0 0 1 54 564.5 Tm (3.1 Contoh Implementasi Pengelolaan Hak Akses & Alih Bahasa) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 548.5 Tm (// includes/auth.php - Cek izin kelola dokumen) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 537.0 Tm (function canManageDocument\(array $doc\): bool {) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 525.5 Tm (    $user = currentUser\(\);) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 514.0 Tm (    if \($user === null\) return false;) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 502.5 Tm (    if \($user['role'] === 'admin'\) return true;) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 491.0 Tm (    return \(int\)$doc['user_id'] === \(int\)$user['id'];) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 479.5 Tm (}) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 468.0 Tm ( ) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 456.5 Tm (// includes/lang.php - Fungsi terjemahan dinamis) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 445.0 Tm (function t\(string $key, array $replace = []\): string {) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 433.5 Tm (    $dict = getTranslations\(\);) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 422.0 Tm (    $text = $dict[$key] ?? $key;) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 410.5 Tm (    foreach \($replace as $k => $v\) {) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 399.0 Tm (        $text = str_replace\(':' . $k, \(string\)$v, $text\);) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 387.5 Tm (    }) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 376.0 Tm (    return $text;) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 364.5 Tm (}) Tj ET
+0.40 0.45 0.55 rg
+BT /F1 8 Tf 1 0 0 1 54 32 Tm (Modul Tutorial FST Digital Repository | Halaman 5 / 8) Tj ET
+
+endstream
+endobj
+16 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 17 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+17 0 obj
+<< /Length 3266 >>
+stream
+0.06 0.16 0.26 rg
+BT /F2 13.5 Tf 1 0 0 1 54 780 Tm (BAB 4: Implementasi Upload PDF, CRUD Dokumen, Preview Inline, dan Download) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 54 760 Tm (----------------------------------------------------------------------------------) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 746 Tm (Proses unggah dokumen \(upload.php\) memvalidasi metadata serta melakukan pengecekan ketat) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 731.5 Tm (pada berkas melalui handlePdfUpload\(\) di includes/functions.php: ukuran maksimal 20 MB,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 717.0 Tm (ekstensi .pdf, dan pengecekan magic bytes '%PDF-' pada 5 byte awal file sebelum disimpan) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 702.5 Tm (dengan nama unik di folder uploads/documents/.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 682.0 Tm (Fitur Edit \(edit.php\) dan Hapus \(delete.php\) memverifikasi kepemilikan dokumen atau) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 667.5 Tm (peran Admin. Ketika dokumen diperbarui dengan PDF baru atau dihapus, berkas lama di) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 653.0 Tm (server ikut dibersihkan.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 632.5 Tm (Untuk membaca dokumen langsung di browser, halaman document.php menampilkan <iframe>) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 618.0 Tm (yang mengarah ke view_pdf.php?id=..., yang mengirimkan header Content-Type:) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 603.5 Tm (application/pdf dan Content-Disposition: inline. Sementara itu, download.php mengirimkan) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 589.0 Tm (Content-Disposition: attachment serta menambah kolom download_count.) Tj ET
+0.11 0.44 0.65 rg
+BT /F2 10.5 Tf 1 0 0 1 54 564.5 Tm (4.1 Validasi Magic Header PDF & Streaming Inline \(view_pdf.php\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 548.5 Tm (// Validasi header PDF pada includes/functions.php) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 537.0 Tm ($fh = fopen\($file['tmp_name'], 'rb'\);) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 525.5 Tm ($magic = $fh ? fread\($fh, 5\) : '';) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 514.0 Tm (if \($fh\) fclose\($fh\);) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 502.5 Tm (if \($magic !== '%PDF-'\) {) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 491.0 Tm (    return ['ok' => false, 'error' => 'Isi berkas bukan PDF yang valid.'];) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 479.5 Tm (}) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 468.0 Tm ( ) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 456.5 Tm (// Streaming inline pada view_pdf.php) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 445.0 Tm (header\('Content-Type: application/pdf'\);) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 433.5 Tm (header\('Content-Disposition: inline; filename="' . $safeDisplayName . '"'\);) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 422.0 Tm (header\('Content-Length: ' . filesize\($filePath\)\);) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 410.5 Tm (readfile\($filePath\);) Tj ET
+0.40 0.45 0.55 rg
+BT /F1 8 Tf 1 0 0 1 54 32 Tm (Modul Tutorial FST Digital Repository | Halaman 6 / 8) Tj ET
+
+endstream
+endobj
+18 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 19 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+19 0 obj
+<< /Length 2017 >>
+stream
+0.06 0.16 0.26 rg
+BT /F2 13.5 Tf 1 0 0 1 54 780 Tm (BAB 5: Pencarian, Pengelompokan, Pagination, dan Fitur Bonus) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 54 760 Tm (----------------------------------------------------------------------------------) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 746 Tm (Halaman utama index.php menyediakan pencarian kata kunci \(mencocokkan judul, nama) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 731.5 Tm (penulis, kata kunci, dan tahun publikasi\), pengelompokan kategori \(Jurnal, Skripsi,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 717.0 Tm (Penelitian, Artikel, Laporan\), filter Program Studi FST, filter tahun, pengurutan hasil,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 702.5 Tm (serta Pagination \(6 dokumen per halaman\).) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 682.0 Tm (Seluruh fitur bonus nilai telah diimplementasikan secara penuh: \(1\) Dashboard statistik) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 667.5 Tm (jumlah dokumen per kategori dan program studi pada dashboard.php, \(2\) Fitur Download PDF) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 653.0 Tm (pada download.php, \(3\) Fitur Bookmark dokumen favorit pada bookmark_toggle.php dan) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 638.5 Tm (bookmarks.php, \(4\) Fitur Rating 1-5 bintang dan Komentar pada comment_submit.php, \(5\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 624.0 Tm (Pagination pada index.php, serta \(6\) Riwayat akses dokumen pada history.php.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 603.5 Tm (Administrator juga memiliki halaman khusus admin.php untuk mengubah peran pengguna) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 589.0 Tm (\(Admin/Pengguna\), mengaktifkan atau menonaktifkan akun, mengelola seluruh dokumen, dan) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 574.5 Tm (menambah Program Studi FST baru.) Tj ET
+0.40 0.45 0.55 rg
+BT /F1 8 Tf 1 0 0 1 54 32 Tm (Modul Tutorial FST Digital Repository | Halaman 7 / 8) Tj ET
+
+endstream
+endobj
+20 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 21 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+21 0 obj
+<< /Length 2950 >>
+stream
+0.06 0.16 0.26 rg
+BT /F2 13.5 Tf 1 0 0 1 54 780 Tm (BAB 6: Panduan Menjalankan dan Menguji Aplikasi) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 9 Tf 1 0 0 1 54 760 Tm (----------------------------------------------------------------------------------) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 746 Tm (Aplikasi dapat dijalankan menggunakan dua cara: melalui Apache + MySQL di XAMPP untuk) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 731.5 Tm (lingkungan produksi kampus, atau langsung menggunakan PHP Built-in Server dengan SQLite) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 10 Tf 1 0 0 1 54 717.0 Tm (otomatis.) Tj ET
+0.11 0.44 0.65 rg
+BT /F2 10.5 Tf 1 0 0 1 54 692.5 Tm (6.1 Langkah Menjalankan Aplikasi di XAMPP / PHP CLI) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 676.5 Tm (Opsi A - Menggunakan XAMPP \(MySQL\):) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 665.0 Tm (1. Salin folder fst-digital-repository ke C:\\xampp\\htdocs\\) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 653.5 Tm (2. Jalankan Apache dan MySQL pada XAMPP Control Panel.) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 642.0 Tm (3. Buka http://localhost/phpmyadmin, buat database `fst_repository`, lalu Import) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 630.5 Tm (file `database/schema.sql`.) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 619.0 Tm (4. Jalankan perintah berikut di terminal folder proyek untuk membuat 8 PDF sampel:) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 607.5 Tm (   php -r "require 'config/database.php'; require 'database/seed_documents.php';) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 596.0 Tm (seedSampleDocuments\(getDB\(\)\);") Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 584.5 Tm (5. Buka http://localhost/fst-digital-repository/ di browser.) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 573.0 Tm ( ) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 561.5 Tm (Opsi B - Menggunakan PHP Built-in Server \(SQLite Otomatis\):) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 550.0 Tm (1. Buka terminal di folder fst-digital-repository.) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 538.5 Tm (2. Jalankan: php -S localhost:8000) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 527.0 Tm (3. Buka http://localhost:8000 di browser \(database SQLite & 8 PDF sampel dibuat) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 515.5 Tm (otomatis\).) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 504.0 Tm ( ) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 492.5 Tm (Akun Demo Pengujian:) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 481.0 Tm (- Admin     : admin@fst.ac.id     / admin123) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 469.5 Tm (- Mahasiswa : mahasiswa@fst.ac.id / user123) Tj ET
+0.12 0.16 0.23 rg
+BT /F3 8.5 Tf 1 0 0 1 60 458.0 Tm (- Dosen     : dosen@fst.ac.id     / user123) Tj ET
+0.40 0.45 0.55 rg
+BT /F1 8 Tf 1 0 0 1 54 32 Tm (Modul Tutorial FST Digital Repository | Halaman 8 / 8) Tj ET
+
+endstream
+endobj
+xref
+0 22
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000163 00000 n 
+0000000233 00000 n 
+0000000308 00000 n 
+0000000376 00000 n 
+0000000522 00000 n 
+0000001681 00000 n 
+0000001827 00000 n 
+0000003517 00000 n 
+0000003665 00000 n 
+0000008856 00000 n 
+0000009004 00000 n 
+0000013921 00000 n 
+0000014069 00000 n 
+0000017706 00000 n 
+0000017854 00000 n 
+0000021173 00000 n 
+0000021321 00000 n 
+0000023391 00000 n 
+0000023539 00000 n 
+trailer
+<< /Size 22 /Root 1 0 R >>
+startxref
+26542
+%%EOF

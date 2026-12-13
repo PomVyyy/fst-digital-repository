@@ -1,0 +1,103 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1686 >>
+stream
+BT
+/F2 11 Tf
+1 0 0 1 54 770 Tm
+(FAKULTAS SAINS DAN TEKNOLOGI - DIGITAL REPOSITORY) Tj
+/F1 9 Tf
+1 0 0 1 54 754 Tm
+(------------------------------------------------------------------------------) Tj
+/F2 15 Tf
+1 0 0 1 54 741 Tm
+() Tj
+/F2 14 Tf
+1 0 0 1 54 719 Tm
+(Peramalan Curah Hujan Bulanan Menggunakan Metode) Tj
+/F2 14 Tf
+1 0 0 1 54 699 Tm
+(Seasonal ARIMA dan Prophet di Wilayah Jawa Barat) Tj
+/F1 10 Tf
+1 0 0 1 54 679 Tm
+() Tj
+/F1 10 Tf
+1 0 0 1 54 664 Tm
+(Author       : Dr. Ratna Dewi, M.Stat.) Tj
+/F1 10 Tf
+1 0 0 1 54 649 Tm
+(Category     : Penelitian \(2026\)) Tj
+/F1 10 Tf
+1 0 0 1 54 634 Tm
+(Study Program: Statistika) Tj
+/F1 10 Tf
+1 0 0 1 54 619 Tm
+(Keywords     : SARIMA, Prophet, Deret Waktu, Peramalan Curah Hujan) Tj
+/F1 9 Tf
+1 0 0 1 54 604 Tm
+(------------------------------------------------------------------------------) Tj
+/F2 11 Tf
+1 0 0 1 54 591 Tm
+(ABSTRACT) Tj
+/F1 10 Tf
+1 0 0 1 54 575 Tm
+() Tj
+/F1 10 Tf
+1 0 0 1 54 560 Tm
+(Penelitian komparatif ini membandingkan performa akurasi model Seasonal ARIMA dan) Tj
+/F1 10 Tf
+1 0 0 1 54 545 Tm
+(Facebook Prophet dalam memprediksi curah hujan bulanan selama periode 10 tahun) Tj
+/F1 10 Tf
+1 0 0 1 54 530 Tm
+(berdasarkan metrik RMSE dan MAPE.) Tj
+/F1 10 Tf
+1 0 0 1 54 515 Tm
+() Tj
+/F2 11 Tf
+1 0 0 1 54 500 Tm
+(1. INTRODUCTION) Tj
+/F1 10 Tf
+1 0 0 1 54 484 Tm
+(This academic document is archived in the FST Digital Repository as part of) Tj
+/F1 10 Tf
+1 0 0 1 54 469 Tm
+(the Faculty of Science and Technology open knowledge initiative.) Tj
+/F1 10 Tf
+1 0 0 1 54 454 Tm
+(Readers may preview this PDF directly in the browser or download a copy) Tj
+/F1 10 Tf
+1 0 0 1 54 439 Tm
+(for academic reference and citation purposes.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000001988 00000 n 
+0000002058 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2133
+%%EOF

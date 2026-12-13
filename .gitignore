@@ -1,0 +1,18 @@
+# Runtime database & session files
+database/repository.sqlite
+database/sessions/*
+!database/sessions/.gitkeep
+
+# User-uploaded PDFs at runtime (keep sample_*.pdf & .gitkeep)
+uploads/documents/doc_*.pdf
+
+# Environment & secrets
+.env
+.env.*
+*.log
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

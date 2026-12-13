@@ -1,0 +1,6 @@
+.git
+database/repository.sqlite
+database/sessions/*
+!database/sessions/.gitkeep
+docs/
+README.md
